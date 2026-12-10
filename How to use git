@@ -1,0 +1,30 @@
+#git-terminal-workflow-demo
+
+Git:version control system,open source
+use to track changes/history/restorr too something if want
+works locally without internet
+how to push ready made code to github(learned
+
+git init
+
+git remote add origin (write url path empty)
+
+git add .
+
+
+
+git commit -m "Initial commit"
+
+
+git push origin  main
+Technologies
+
+- Git
+- GitHub
+- Command Line Interface (CLI)=use to tall with operating system can use commands like
+- learned
+- pwd,cd,mkdir,rmdir,rkdir,clr,ls etc
+- 
+
+
+
